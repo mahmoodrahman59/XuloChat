@@ -1,0 +1,41 @@
+<script>
+  if (!localStorage.getItem("chatUser")) {
+    location.href = "registration.html";
+  }
+</script>
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Chat</title>
+  <link rel="stylesheet" href="chat.css">
+</head>
+<body>
+
+<div class="chat">
+  <div id="status">
+    <span id="onlineDot"></span>
+    <span id="statusText">Connecting...</span>
+
+    <button class="reportBtn" id="Btn" style="float:right;">🚩 Report</button>
+
+  </div>
+
+  <div id="messages"></div>
+
+  <div id="typing" style="display:none;">Partner is typing...</div>
+
+  <div class="input-area">
+    <button id="bottomBtn">😊</button>
+    <input id="msg" placeholder="Type message..." autocomplete="off">
+    <button id="bottomBtn" onclick="send()">Send</button>
+  </div>
+</div>
+
+<audio id="msgSound" src="https://assets.mixkit.co/sfx/preview/mixkit-message-pop-alert-2354.mp3"></audio>
+
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="chat.js"></script>
+</body>
+</html>

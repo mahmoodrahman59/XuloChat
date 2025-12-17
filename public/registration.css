@@ -1,0 +1,129 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #ffffff 50%, #8eb4f9 50%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.register-container {
+  background: #fff;
+  /* background-color: #020b39fb; */
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+  width: 320px;
+  text-align: center;
+}
+
+.register-container h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.register-container input,
+.register-container select {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+.register-container button {
+  width: 100%;
+  padding: 12px;
+  /* background: #000000; */
+  background: #8eb4f9;
+  color: white;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.register-container button:hover {
+  background: #6982af;
+}
+
+#message {
+  margin-top: 15px;
+  color: green;
+  font-weight: bold;
+}
+
+.typeArea {
+  background: rgba(255, 254, 254, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #000000;
+  font-size: 14px;
+  padding: 10px 15px;
+  border-radius: 10px;
+  outline: none;
+  transition: border-color 0.3s, box-shadow 0.3s;
+  margin-bottom: 10px;
+
+}
+
+.box{
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  height: 45vh;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  width: 15%;
+  border-radius: 8px;
+  padding: 10px;
+  background: rgba(255, 255, 255, 0.3);
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  box-shadow:  #ffffff0f 0px 4px 6px -1px, #000000 0px 2px 4px -1px;
+}
+
+.registerBtn{
+  background: #8eb4f9;
+  color: #000000;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+}
+
+.registerBtn:hover {
+  background: #6982af;
+}
+
+h2 {
+  font-size: 35px;
+  margin-bottom: 20px;
+  color: #000000;
+  text-align: center;
+}
+
+.typeArea::placeholder {
+  color: #000000;
+  opacity: 0.7;
+
+}
+
+.age-check {
+  display: flex;
+  align-items: center;
+  font-size: 13px;
+  margin: 10px 0;
+  color: #000000;
+}
+
+.age-check input {
+  margin-right: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
